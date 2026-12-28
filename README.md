@@ -1,12 +1,41 @@
-# FisErr
+<p align="center"><img src="assets/logo.png" width="140" alt="Logo de FisErr"></p>
+
+<h1 align="center">FisErr</h1>
+
+<p align="center"><b>Propagación de errores según la GUM: de la ecuación al resultado con su incertidumbre</b></p>
+
+<p align="center">
+  <a href="https://github.com/malvarezdam/FisErr/releases/latest"><img src="https://img.shields.io/github/v/release/malvarezdam/FisErr?label=versi%C3%B3n&color=14505A" alt="Última versión"></a>
+  <a href="#descargas"><img src="https://img.shields.io/badge/Windows-10%20y%2011-14505A" alt="Windows: 10 y 11"></a>
+  <a href="#compilar-desde-el-código"><img src="https://img.shields.io/badge/hecho%20en-Rust-14505A?logo=rust" alt="hecho en: Rust"></a>
+  <a href="#cómo-se-usa"><img src="https://img.shields.io/badge/m%C3%A9todos-5-14505A" alt="métodos: 5"></a>
+  <a href="#descargas"><img src="https://img.shields.io/badge/idioma-espa%C3%B1ol%20%7C%20English-14505A" alt="idioma: español | English"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/uso-gratuito%2C%20citando%20al%20autor-FFA412" alt="uso: gratuito, citando al autor"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/malvarezdam/FisErr/releases/latest/download/FisErr-portable.zip"><b>⬇ Descargar FisErr</b></a> ·
+  <a href="manual/Manual_FisErr.pdf">Manual</a> ·
+  <a href="manual/Manual_FisErr_EN.pdf">Manual in English</a> ·
+  <a href="#usarlo-con-una-ia">Usarlo con una IA</a> ·
+  <a href="#cómo-citar">Cómo citar</a>
+</p>
 
 **© 2026 Martín Álvarez de Araya.** Todos los derechos reservados. El uso es **gratuito** y siempre se debe **citar al autor**. Está prohibido venderlo, presentarlo como propio, copiar o modificar su código y usarlo para entrenar IA. Ver [LICENSE](LICENSE).
 
-<p align="center"><img src="assets/logo.png" width="110" alt="Logo de FisErr"></p>
+---
 
 Calcula el **error de una magnitud** a partir de mediciones. Escribes la ecuación, indicas qué nombres son mediciones con error y cuáles son constantes, y obtienes el **valor final con su error** y la **función del error** en forma simbólica, según la GUM. La lógica numérica está escrita en Rust.
 
-> **Ejemplo:** `g = 4*pi^2*L/T^2`, con L = 1,000 ± 0,001 m y T = 2,007 ± 0,005 s → **g = 9,80 ± 0,05 m/s²**
+**Ejemplo:** la gravedad con un péndulo, con L = 1,000 ± 0,001 m y T = 2,007 ± 0,005 s.
+
+| Escribes | FisErr entrega |
+|---|---|
+| `4*pi^2*L/T^2` | **g = 9,80 ± 0,05 m/s²** |
+
+La función del error, en forma simbólica:
+
+$$\sigma_g = \sqrt{\left(\frac{4\pi^2}{T^2}\right)^2 \sigma_L^2 + \left(\frac{8\pi^2 L}{T^3}\right)^2 \sigma_T^2}$$
 
 Incluye una herramienta para que **Claude**, **ChatGPT** (Codex) y **Gemini** (Gemini CLI) propaguen errores con los mismos cálculos. Para ajustar modelos y hacer gráficos existe **[FisGraf](https://github.com/malvarezdam/FisGraf)**, un programa aparte.
 

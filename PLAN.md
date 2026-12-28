@@ -50,3 +50,5 @@ flowchart LR
   - Manual propio en español e inglés.
   - La preferencia de idioma dejó de ser común con FisGraf: hay que elegir inglés una vez más.
   - La versión sigue siendo 1.0.0.
+- [x] **Repositorio de GitHub personalizado** (pedido del usuario, 2026-12-28)
+  - README con cabecera propia (logo, insignias en el color de FisErr y enlaces directos), descripción, temas y etiquetas de issues propios.
