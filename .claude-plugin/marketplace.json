@@ -1,14 +1,14 @@
 {
-  "name": "fisgraf-fiserr",
+  "name": "fiserr",
   "owner": { "name": "Martín Álvarez de Araya", "url": "https://github.com/malvarezdam" },
   "metadata": {
-    "description": "FisGraf y FisErr, de Martín Álvarez de Araya: errores, ajustes y gráficos de física para Claude Code."
+    "description": "FisErr, de Martín Álvarez de Araya: propagación de errores según la GUM (derivadas parciales, segundo orden, Monte Carlo, Kragten y cota máxima), para Claude Code."
   },
   "plugins": [
     {
-      "name": "fisgraf",
+      "name": "fiserr",
       "source": "./ia/claude",
-      "description": "Propagación de errores, ajuste de modelos con incertidumbres y gráficos científicos en LaTeX con fisgraf-cli.",
+      "description": "Propagación de errores según la GUM (derivadas parciales, segundo orden, Monte Carlo, Kragten y cota máxima), con fiserr-cli.",
       "version": "1.0.0"
     }
   ]

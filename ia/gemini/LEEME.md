@@ -1,8 +1,8 @@
-# FisGraf para Gemini
+# FisErr para Gemini
 
-FisGraf y FisErr © 2026 Martín Álvarez de Araya. Uso gratuito citando al autor ([LICENSE](../../LICENSE)).
+FisErr © 2026 Martín Álvarez de Araya. Uso gratuito citando al autor ([LICENSE](../../LICENSE)).
 
-Con esto, **Gemini CLI** (la terminal de Gemini, gratis con una cuenta de Google) puede usar FisGraf como herramienta para calcular errores, ajustar modelos y crear gráficos.
+Con esto, **Gemini CLI** (la terminal de Gemini, gratis con una cuenta de Google) puede usar FisErr como herramienta para propagar errores.
 
 > **Nota:** la app web y el chat de Gemini (gemini.google.com) no pueden ejecutar programas en tu computador. Para eso está Gemini CLI.
 
@@ -11,33 +11,33 @@ Con esto, **Gemini CLI** (la terminal de Gemini, gratis con una cuenta de Google
 En PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/malvarezdam/FisGraf-FisErr/main/ia/instalar.ps1 | iex
+irm https://raw.githubusercontent.com/malvarezdam/FisErr/main/ia/instalar.ps1 | iex
 ```
 
-Si ya usaste Gemini CLI al menos una vez (existe `%USERPROFILE%\.gemini`), el instalador registra el servidor `fisgraf` en `%USERPROFILE%\.gemini\settings.json`. Antes guarda una copia `.bak`.
+Si ya usaste Gemini CLI al menos una vez (existe `%USERPROFILE%\.gemini`), el instalador registra el servidor `fiserr` en `%USERPROFILE%\.gemini\settings.json`. Antes guarda una copia `.bak`.
 
 ## Como extensión de Gemini CLI
 
-1. Descarga **IA_Gemini.zip** de la [última versión](https://github.com/malvarezdam/FisGraf-FisErr/releases/latest) y descomprímelo.
-2. Instala la carpeta `fisgraf`:
+1. Descarga **FisErr_Gemini.zip** de la [última versión](https://github.com/malvarezdam/FisErr/releases/latest) y descomprímelo.
+2. Instala la carpeta `fiserr`:
 
    ```powershell
-   gemini extensions install "C:\ruta\a\fisgraf"
+   gemini extensions install "C:\ruta\a\fiserr"
    ```
 
-   Si tu versión de Gemini CLI no acepta rutas locales, usa `gemini extensions link "C:\ruta\a\fisgraf"`, o el método manual de abajo.
+   Si tu versión de Gemini CLI no acepta rutas locales, usa `gemini extensions link "C:\ruta\a\fiserr"`, o el método manual de abajo.
 
 La extensión trae el ejecutable, la configuración del servidor (`gemini-extension.json`) y las instrucciones para Gemini (`GEMINI.md`).
 
 ## Manual
 
-Descarga **IA_fisgraf-cli.exe** y guárdalo, por ejemplo, como `C:\Users\TU_USUARIO\.fisgraf\fisgraf-cli.exe`. Después agrega esto a `%USERPROFILE%\.gemini\settings.json`:
+Descarga **fiserr-cli.exe** y guárdalo, por ejemplo, como `C:\Users\TU_USUARIO\.fiserr\fiserr-cli.exe`. Después agrega esto a `%USERPROFILE%\.gemini\settings.json`:
 
 ```json
 {
   "mcpServers": {
-    "fisgraf": {
-      "command": "C:\\Users\\TU_USUARIO\\.fisgraf\\fisgraf-cli.exe",
+    "fiserr": {
+      "command": "C:\\Users\\TU_USUARIO\\.fiserr\\fiserr-cli.exe",
       "args": ["mcp"],
       "timeout": 300000
     }
@@ -45,4 +45,4 @@ Descarga **IA_fisgraf-cli.exe** y guárdalo, por ejemplo, como `C:\Users\TU_USUA
 }
 ```
 
-Comprueba con `/mcp` dentro de Gemini CLI que aparece `fisgraf` con sus 5 herramientas. Después pídele, por ejemplo: «calcula el error de g = 4π²L/T² con L = 1,000 ± 0,001 m y T = 2,007 ± 0,005 s».
+Comprueba con `/mcp` dentro de Gemini CLI que aparece `fiserr` con sus 2 herramientas. Después pídele, por ejemplo: «calcula el error de g = 4π²L/T² con L = 1,000 ± 0,001 m y T = 2,007 ± 0,005 s».

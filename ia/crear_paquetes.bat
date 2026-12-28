@@ -1,14 +1,14 @@
 @echo off
-rem FisGraf y FisErr (c) 2026 Martin Alvarez de Araya. Uso gratuito citando al autor (ver LICENSE).
-rem Parte de IA: compila fisgraf-cli (+crt-static, sin dependencias) y arma los paquetes
+rem FisErr (c) 2026 Martin Alvarez de Araya. Uso gratuito citando al autor (ver LICENSE).
+rem Parte de IA: compila fiserr-cli (+crt-static, sin dependencias) y arma los paquetes
 rem para Claude, ChatGPT (Codex) y Gemini en dist\ (ver crear_paquetes.ps1).
 setlocal
 rem Raiz del repositorio (este archivo esta en ia\).
 cd /d "%~dp0.."
 
-echo [IA 1/2] Compilando fisgraf-cli portable...
+echo [IA 1/2] Compilando fiserr-cli portable...
 set "RUSTFLAGS=-C target-feature=+crt-static"
-cargo build --release -p fisgraf-cli --target-dir target\portable
+cargo build --release -p fiserr-cli --target-dir target\portable
 if errorlevel 1 goto fallo
 set "RUSTFLAGS="
 
