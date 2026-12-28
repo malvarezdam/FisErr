@@ -10,9 +10,23 @@ Calcula el **error de una magnitud** a partir de mediciones. Escribes la ecuaci�
 
 Incluye una herramienta para que **Claude**, **ChatGPT** (Codex) y **Gemini** (Gemini CLI) propaguen errores con los mismos cálculos. Para ajustar modelos y hacer gráficos existe **[FisGraf](https://github.com/malvarezdam/FisGraf)**, un programa aparte.
 
-**Contenido:** [Descargas](#descargas) · [Cómo se usa](#cómo-se-usa) · [Cómo escribir ecuaciones](#cómo-escribir-ecuaciones) · [Usarlo con una IA](#usarlo-con-una-ia) · [Cómo pedirle las cosas a la IA](#cómo-pedirle-las-cosas-a-la-ia) · [Problemas frecuentes](#problemas-frecuentes) · [Cómo citar](#cómo-citar) · [Compilar](#compilar-desde-el-código)
+**Contenido:** [¿FisGraf o FisErr?](#fisgraf-o-fiserr) · [Descargas](#descargas) · [Cómo se usa](#cómo-se-usa) · [Cómo escribir ecuaciones](#cómo-escribir-ecuaciones) · [Usarlo con una IA](#usarlo-con-una-ia) · [Cómo pedirle las cosas a la IA](#cómo-pedirle-las-cosas-a-la-ia) · [Problemas frecuentes](#problemas-frecuentes) · [Cómo citar](#cómo-citar) · [Compilar](#compilar-desde-el-código)
 
 > **English:** FisErr is an error propagation calculator: type an equation and your measurements, and get the final value with its uncertainty and the symbolic error formula. Open the **Idioma / Language** menu and choose **English**. Free to use, always citing the author ([LICENSE](LICENSE)). In English, numbers use a decimal point. Manual: [FisErr manual (PDF)](manual/Manual_FisErr_EN.pdf).
+
+## ¿FisGraf o FisErr?
+
+| | **[FisGraf](https://github.com/malvarezdam/FisGraf)** | **FisErr** (este) |
+|---|---|---|
+| **Para qué** | Analizar una tabla de datos y hacer el gráfico | Obtener el error de una magnitud calculada con una fórmula |
+| **Partes de** | Un Excel o CSV con mediciones | Una ecuación y el valor ± σ de cada medición |
+| Barras de error y ajuste de modelos (parámetros ± σ, R², χ²) | Sí | No |
+| Gráficos en LaTeX, PDF, PNG y SVG | Sí | No |
+| Propagación de errores (cinco métodos, función del error) | Sí, en la pestaña **Propagación** | Sí, es todo el programa |
+| Necesita MiKTeX o TeX Live | Solo para la vista LaTeX y para exportar | No |
+| Skill para IA | `fisgraf`: ajustes y gráficos | `fiserr`: propagación de errores |
+
+FisGraf ya incluye la calculadora de errores: con él no necesitas FisErr. FisErr es la opción ligera para quien solo quiere propagar errores, sin gráficos. La excepción es la IA: la propagación solo está en la skill `fiserr`.
 
 ## Descargas
 
