@@ -52,3 +52,6 @@ flowchart LR
   - La versión sigue siendo 1.0.0.
 - [x] **Repositorio de GitHub personalizado** (pedido del usuario, 2026-12-28)
   - README con cabecera propia (logo, insignias en el color de FisErr y enlaces directos), descripción, temas y etiquetas de issues propios.
+- [x] **Dependencias con fallos conocidos** (pedido del usuario, 2026-12-31)
+  - `serde_json` 1.0.158, `url` 2.5.9, `zbus` 5.19.2 y `zvariant` 5.15.2. Sin cambios en el código. Fuente: avisos RUSTSEC, consultados en OSV.
+  - Release v1.0.0: se reemplazan el portable, `fiserr-cli.exe` y los tres zip de IA, con la huella SHA-256 nueva en SKILL.md. Una skill anterior sin el `.exe` ya no puede descargarlo: hay que actualizarla. La versión sigue siendo 1.0.0.

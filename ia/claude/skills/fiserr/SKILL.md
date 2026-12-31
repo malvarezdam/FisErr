@@ -30,7 +30,7 @@ Búscalo en este orden y usa el primero que exista:
 
    ```bash
    mkdir -p ~/.fiserr && curl -fsSL -o ~/.fiserr/fiserr-cli.exe https://github.com/malvarezdam/FisErr/releases/download/v1.0.0/fiserr-cli.exe
-   echo "fb20bc8248692a23d054537762f3d4056283dfeedbce14a9aba242bc01f33d20 *$HOME/.fiserr/fiserr-cli.exe" | sha256sum -c -
+   echo "83972af64856fe83a92cdba729cf1f140415c29ff376c504e63f54790f0f4a42 *$HOME/.fiserr/fiserr-cli.exe" | sha256sum -c -
    ```
 
    Si la huella no coincide, borra el archivo, no lo ejecutes y avisa al usuario. Si no acepta la descarga, indícale la página y el nombre del archivo para que lo baje a mano.
